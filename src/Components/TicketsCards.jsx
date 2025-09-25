@@ -1,12 +1,25 @@
-const TicketsCards = ({ data, issue }) => {
+const TicketsCards = ({ data,setData, issue }) => {
 
+    const handleClick = () =>{
+        console.log('clicked')
+        const currentData = data.find(element => element.id == issue.id)
+        if(currentData.status == 'Open'){
+            currentData.status = 'In-Progress'
+        }
+
+
+        const resData = data.filter(elm => elm.id !== issue.id)
+
+        setData([currentData, ...resData])
+
+    }
 
     return (
 
 
 
 
-        <div className='h-full bg-white shadow-md hover:shadow-xl cursor-pointer duration-500 rounded-lg p-5 space-y-3'>
+        <div onClick={handleClick} className='h-full bg-white shadow-md hover:shadow-xl cursor-pointer duration-500 rounded-lg p-5 space-y-3'>
             <div className='flex justify-between'>
                 <h3 className='text-xl font-bold'>{issue.title}</h3>
                 <p className={`font-semibold ${issue.status == 'Open' ? 'text-green-500 bg-green-100' : 'text-yellow-500 bg-yellow-100'} py-1 px-3 rounded-full`}>{issue.status}</p>

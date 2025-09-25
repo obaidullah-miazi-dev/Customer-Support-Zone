@@ -29,7 +29,7 @@ const IssuesManage = ({ fetchPromise }) => {
 
                 
                 <div className='col-span-2 p-3'>
-                <History data={data}></History>
+                <History data={data} setData={setData}></History>
 
                 </div>
 
