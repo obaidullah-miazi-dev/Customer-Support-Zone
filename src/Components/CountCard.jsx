@@ -15,7 +15,7 @@ const CountCard = ({data}) => {
                         <h1 className='md:text-4xl font-bold text-white mb-5 text-nowrap'>In Progress</h1>
                         <h1 className='md:text-4xl font-bold text-white text-center'>{inProgressData.length}</h1>
                     </div>
-                    <img className='rotate-180 w-28 xl:w-fit' src={vector1} alt="" />
+                    <img className='scale-x-[-1] w-28 xl:w-fit' src={vector1} alt="" />
                 </div>
 
                 <div className='bg-gradient-to-br from-[#54CF68] to-[#00827A] flex justify-between items-center rounded-lg'>
@@ -24,7 +24,7 @@ const CountCard = ({data}) => {
                         <h1 className='md:text-4xl font-bold text-white mb-5'>Resolved</h1>
                         <h1 className='md:text-4xl font-bold text-white text-center'>{resolvedData.length}</h1>
                     </div>
-                    <img className='rotate-180 w-28 xl:w-fit' src={vector1} alt="" />
+                    <img className='scale-x-[-1] w-28 xl:w-fit' src={vector1} alt="" />
                 </div>
             </div>
         </Container>

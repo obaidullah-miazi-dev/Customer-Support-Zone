@@ -11,7 +11,7 @@ const Footer = () => {
                             CS — Ticket System
                         </h3>
                         <p className="text-sm">
-                            PH Assignment system is a platform that centralizes, tracks, and
+                            CS — Ticket system is a platform that centralizes, tracks, and
                             manages requests or issues.
                         </p>
                     </div>
