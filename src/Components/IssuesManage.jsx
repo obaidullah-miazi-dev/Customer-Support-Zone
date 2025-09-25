@@ -13,7 +13,7 @@ const IssuesManage = ({ fetchPromise }) => {
             <CountCard data={data}></CountCard>
             
             <Container>
-                <div className='md:grid grid-cols-8 gap-8 mt-12 px-2 md:px-0'>
+                <div className='md:grid grid-cols-8 gap-8 mt-12 px-2 md:px-0 mb-8'>
 
                 <div className='col-span-6'>
                     <h1 className='text-2xl font-bold mb-5'>Customer Tickets</h1>

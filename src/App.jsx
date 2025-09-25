@@ -6,6 +6,7 @@ import Navbar from './Components/Navbar'
 import TicketsCards from './Components/TicketsCards'
 import IssuesManage from './Components/IssuesManage'
 import { ToastContainer } from 'react-toastify';
+import Footer from './Components/Footer'
 
 
 const fetchData = async () => {
@@ -24,6 +25,7 @@ function App() {
         <IssuesManage fetchPromise={fetchPromise}>
       </IssuesManage>
       </Suspense>
+      <Footer></Footer>
     </>
   )
 }
