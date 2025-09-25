@@ -13,11 +13,11 @@ const IssuesManage = ({ fetchPromise }) => {
             <CountCard data={data}></CountCard>
             
             <Container>
-                <div className='grid grid-cols-8 gap-8 mt-12'>
+                <div className='md:grid grid-cols-8 gap-8 mt-12 px-2 md:px-0'>
 
                 <div className='col-span-6'>
                     <h1 className='text-2xl font-bold mb-5'>Customer Tickets</h1>
-                    <div className='grid grid-cols-2 gap-6'>
+                    <div className='md:grid grid-cols-2 gap-6'>
                         {
                             data.filter(issue =>  issue.status == 'Open' || issue.status == 'In-Progress')
                                 .map((issue,ind) => (<TicketsCards key={ind} issue={issue} data={data} setData={setData}></TicketsCards>))
