@@ -1,12 +1,14 @@
 
 import './App.css'
+import Navbar from './Components/Navbar'
 
 function App() {
 
 
   return (
     <>
-     <h1>Start Assignment 7</h1>
+    <Navbar></Navbar>
+     
     </>
   )
 }
