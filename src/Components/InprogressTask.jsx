@@ -26,7 +26,7 @@ const InprogressTask = ({ data, setData }) => {
                             {
                                 <div className='p-4 rounded-lg shadow-md'>
                                     <h1 className='text-2xl font-semibold'>{el.title}</h1>
-                                    <button className='w-full bg-green-600 font-semibold py-2 text-white my-2 rounded-lg mt-5' onClick={() => handleCompleteBtn(el)}>Complete</button>
+                                    <button className='w-full bg-green-600 font-semibold py-2 text-white my-2 rounded-lg mt-5 cursor-pointer' onClick={() => handleCompleteBtn(el)}>Complete</button>
                                 </div>
                             }
                         </div>
