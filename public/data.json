@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1001,
+    "title": "Login issue",
+    "description": "Unable to log into the account with correct credentials.",
+    "customer": "John Doe",
+    "priority": "High",
+    "status": "In Progress",
+    "createdtime": "2025-09-01T09:15:00"
+  },
+  {
+    "id": 1002,
+    "title": "Payment failure",
+    "description": "Transaction failed during checkout, amount deducted but no order placed.",
+    "customer": "Alice Smith",
+    "priority": "Critical",
+    "status": "Open",
+    "createdtime": "2025-09-01T10:25:00"
+  },
+  {
+    "id": 1003,
+    "title": "Slow website",
+    "description": "The website is very slow to load on mobile devices.",
+    "customer": "Michael Johnson",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdtime": "2025-09-02T08:45:00"
+  },
+  {
+    "id": 1004,
+    "title": "Refund request",
+    "description": "Requested refund for a canceled subscription.",
+    "customer": "Sophia Williams",
+    "priority": "High",
+    "status": "Open",
+    "createdtime": "2025-09-02T12:30:00"
+  },
+  {
+    "id": 1005,
+    "title": "Email not received",
+    "description": "Verification email not being delivered after signup.",
+    "customer": "David Brown",
+    "priority": "Low",
+    "status": "Open",
+    "createdtime": "2025-09-03T11:00:00"
+  },
+  {
+    "id": 1006,
+    "title": "App crash",
+    "description": "Mobile app crashes immediately after launch on Android 14.",
+    "customer": "Emily Davis",
+    "priority": "Critical",
+    "status": "In Progress",
+    "createdtime": "2025-09-03T15:10:00"
+  },
+  {
+    "id": 1007,
+    "title": "Password reset not working",
+    "description": "Password reset link expires immediately after clicking.",
+    "customer": "James Wilson",
+    "priority": "High",
+    "status": "Open",
+    "createdtime": "2025-09-04T09:40:00"
+  },
+  {
+    "id": 1008,
+    "title": "Feature request: Dark mode",
+    "description": "Request to add dark mode support for better usability.",
+    "customer": "Olivia Martinez",
+    "priority": "Low",
+    "status": "In Progress",
+    "createdtime": "2025-09-04T14:55:00"
+  },
+  {
+    "id": 1009,
+    "title": "Incorrect billing",
+    "description": "Charged twice for the same service in the latest invoice.",
+    "customer": "Daniel Garcia",
+    "priority": "Critical",
+    "status": "Open",
+    "createdtime": "2025-09-05T10:20:00"
+  },
+  {
+    "id": 1010,
+    "title": "Account locked",
+    "description": "Account locked due to multiple failed login attempts.",
+    "customer": "Ava Martinez",
+    "priority": "High",
+    "status": "In Progress",
+    "createdtime": "2025-09-05T13:35:00"
+  },
+  {
+    "id": 1011,
+    "title": "UI glitch",
+    "description": "Text overlapping on the checkout page in Safari browser.",
+    "customer": "William Anderson",
+    "priority": "Medium",
+    "status": "Open",
+    "createdtime": "2025-09-06T11:50:00"
+  },
+  {
+    "id": 1012,
+    "title": "Notification issue",
+    "description": "Push notifications not being delivered on iOS devices.",
+    "customer": "Mia Thompson",
+    "priority": "High",
+    "status": "In Progress",
+    "createdtime": "2025-09-06T16:05:00"
+  },
+  {
+    "id": 1013,
+    "title": "Subscription upgrade problem",
+    "description": "Unable to upgrade subscription plan due to a server error.",
+    "customer": "Ethan White",
+    "priority": "Critical",
+    "status": "Open",
+    "createdtime": "2025-09-07T09:10:00"
+  },
+  {
+    "id": 1014,
+    "title": "Search not working",
+    "description": "Search feature shows no results even for existing items.",
+    "customer": "Isabella Harris",
+    "priority": "Medium",
+    "status": "In Progress",
+    "createdtime": "2025-09-07T12:25:00"
+  },
+  {
+    "id": 1015,
+    "title": "Profile picture upload issue",
+    "description": "Unable to upload profile picture, file format not recognized.",
+    "customer": "Benjamin Clark",
+    "priority": "Low",
+    "status": "Open",
+    "createdtime": "2025-09-08T10:45:00"
+  }
+]
