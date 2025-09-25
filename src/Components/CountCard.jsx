@@ -2,7 +2,10 @@ import React from 'react';
 import Container from './Container';
 import vector1 from '../assets/vector1.png'
 
-const CountCard = () => {
+const CountCard = ({data}) => {
+    console.log(data);
+    const inProgressData = data.filter(elm => elm.status == 'In-Progress')
+    const resolvedData = data.filter(elm => elm.status == 'Resolved')
     return (
         <Container>
             <div className='grid grid-cols-2 gap-5 mt-16'>
@@ -10,7 +13,7 @@ const CountCard = () => {
                     <img src={vector1} alt="" />
                     <div>
                         <h1 className='text-4xl font-bold text-white mb-5 text-nowrap'>In Progress</h1>
-                        <h1 className='text-4xl font-bold text-white text-center'>0</h1>
+                        <h1 className='text-4xl font-bold text-white text-center'>{inProgressData.length}</h1>
                     </div>
                     <img className='rotate-180' src={vector1} alt="" />
                 </div>
@@ -19,7 +22,7 @@ const CountCard = () => {
                     <img src={vector1} alt="" />
                     <div>
                         <h1 className='text-4xl font-bold text-white mb-5'>Resolved</h1>
-                        <h1 className='text-4xl font-bold text-white text-center'>0</h1>
+                        <h1 className='text-4xl font-bold text-white text-center'>{resolvedData.length}</h1>
                     </div>
                     <img className='rotate-180' src={vector1} alt="" />
                 </div>
