@@ -1,15 +1,12 @@
-
-import Container from './Container';
-
 const TicketsCards = ({ data, issue }) => {
 
 
     return (
-        <Container>
+        
 
 
 
-            <div className='col-span-6 bg-white shadow-md hover:shadow-xl cursor-pointer duration-500 rounded-lg p-5 space-y-3'>
+            <div className='h-full bg-white shadow-md hover:shadow-xl cursor-pointer duration-500 rounded-lg p-5 space-y-3'>
                 <div className='flex justify-between'>
                     <h3 className='text-xl font-bold'>{issue.title}</h3>
                     <p className={`font-semibold ${issue.status == 'Open' ? 'text-green-500 bg-green-100' : 'text-yellow-500 bg-yellow-100'} py-1 px-3 rounded-full`}>Open</p>
@@ -31,7 +28,7 @@ const TicketsCards = ({ data, issue }) => {
 
 
 
-        </Container>
+        
     );
 };
 

@@ -9,7 +9,7 @@ const CountCard = () => {
                 <div className='bg-gradient-to-br from-[#632EE3] to-[#9F62F2] flex justify-between items-center rounded-lg'>
                     <img src={vector1} alt="" />
                     <div>
-                        <h1 className='text-4xl font-bold text-white mb-5'>In Progress</h1>
+                        <h1 className='text-4xl font-bold text-white mb-5 text-nowrap'>In Progress</h1>
                         <h1 className='text-4xl font-bold text-white text-center'>0</h1>
                     </div>
                     <img className='rotate-180' src={vector1} alt="" />

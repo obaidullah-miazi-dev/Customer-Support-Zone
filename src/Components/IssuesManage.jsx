@@ -2,6 +2,7 @@ import React, { use, useState } from 'react';
 import CountCard from './CountCard';
 import TicketsCards from './TicketsCards';
 import Container from './Container';
+import History from './History';
 
 const IssuesManage = ({ fetchPromise }) => {
     const initialData = use(fetchPromise)
@@ -9,20 +10,25 @@ const IssuesManage = ({ fetchPromise }) => {
     console.log(data);
     return (
         <Container>
-            <CountCard></CountCard>
+            <CountCard data={data}></CountCard>
             
             <Container>
                 <div className='grid grid-cols-8 gap-8 mt-12'>
 
                 <div className='col-span-6'>
-                    <div className='grid grid-cols-2 gap-8'>
+                    <h1 className='text-2xl font-bold mb-5'>Customer Tickets</h1>
+                    <div className='grid grid-cols-2 gap-6'>
                         {
                             data.map((issue,ind) => <TicketsCards key={ind} issue={issue} data={data} setData={setData}></TicketsCards>)
                         }
                     </div>
                 </div>
 
+                
+                <div className='col-span-2 p-3'>
+                <History></History>
 
+                </div>
 
 
                 </div>
