@@ -21,7 +21,12 @@ function App() {
   return (
     <>
       <Navbar></Navbar>
-      <Suspense fallback={<p>loading data....</p>}>
+      <Suspense fallback={ <div className="flex justify-center items-center h-screen">
+      <div className="relative w-16 h-16">
+        <div className="absolute inset-0 border-4 border-t-transparent border-purple-500 rounded-full animate-spin"></div>
+        
+      </div>
+    </div>}>
         <IssuesManage fetchPromise={fetchPromise}>
       </IssuesManage>
       </Suspense>
