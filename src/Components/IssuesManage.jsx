@@ -19,14 +19,17 @@ const IssuesManage = ({ fetchPromise }) => {
                     <h1 className='text-2xl font-bold mb-5'>Customer Tickets</h1>
                     <div className='grid grid-cols-2 gap-6'>
                         {
-                            data.map((issue,ind) => <TicketsCards key={ind} issue={issue} data={data} setData={setData}></TicketsCards>)
-                        }
+                            data.filter(issue =>  issue.status == 'Open' || issue.status == 'In-Progress')
+                                .map((issue,ind) => (<TicketsCards key={ind} issue={issue} data={data} setData={setData}></TicketsCards>))
+                                
+                            } 
+                        
                     </div>
                 </div>
 
                 
                 <div className='col-span-2 p-3'>
-                <History></History>
+                <History data={data}></History>
 
                 </div>
 
