@@ -5,6 +5,7 @@ import CountCard from './Components/CountCard'
 import Navbar from './Components/Navbar'
 import TicketsCards from './Components/TicketsCards'
 import IssuesManage from './Components/IssuesManage'
+import { ToastContainer } from 'react-toastify';
 
 
 const fetchData = async () => {

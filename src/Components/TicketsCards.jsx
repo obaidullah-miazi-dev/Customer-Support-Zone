@@ -1,3 +1,5 @@
+import { toast, ToastContainer } from "react-toastify";
+
 const TicketsCards = ({ data,setData, issue }) => {
 
     const handleClick = () =>{
@@ -11,7 +13,7 @@ const TicketsCards = ({ data,setData, issue }) => {
         const resData = data.filter(elm => elm.id !== issue.id)
 
         setData([currentData, ...resData])
-
+        toast('In Progress...')
     }
 
     return (
@@ -35,6 +37,7 @@ const TicketsCards = ({ data,setData, issue }) => {
                     <p className='font-semibold text-gray-500'>{issue.customer}</p>
                     <p className='text-gray-500'>{issue.createdtime}</p>
                 </div>
+                <ToastContainer></ToastContainer>
             </div>
         </div>
 
