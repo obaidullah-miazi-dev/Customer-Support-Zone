@@ -1,14 +1,28 @@
 
+import { Suspense } from 'react'
 import './App.css'
+import CountCard from './Components/CountCard'
 import Navbar from './Components/Navbar'
+import TicketsCards from './Components/TicketsCards'
+import IssuesManage from './Components/IssuesManage'
+
+
+const fetchData = async () => {
+  const res = await fetch('/data.json')
+  return res.json()
+}
 
 function App() {
 
+  const fetchPromise = fetchData()
 
   return (
     <>
-    <Navbar></Navbar>
-     
+      <Navbar></Navbar>
+      <Suspense fallback={<p>loading data....</p>}>
+        <IssuesManage fetchPromise={fetchPromise}>
+      </IssuesManage>
+      </Suspense>
     </>
   )
 }

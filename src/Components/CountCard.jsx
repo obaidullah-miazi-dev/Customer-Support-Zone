@@ -1,0 +1,31 @@
+import React from 'react';
+import Container from './Container';
+import vector1 from '../assets/vector1.png'
+
+const CountCard = () => {
+    return (
+        <Container>
+            <div className='grid grid-cols-2 gap-5 mt-16'>
+                <div className='bg-gradient-to-br from-[#632EE3] to-[#9F62F2] flex justify-between items-center rounded-lg'>
+                    <img src={vector1} alt="" />
+                    <div>
+                        <h1 className='text-4xl font-bold text-white mb-5'>In Progress</h1>
+                        <h1 className='text-4xl font-bold text-white text-center'>0</h1>
+                    </div>
+                    <img className='rotate-180' src={vector1} alt="" />
+                </div>
+
+                <div className='bg-gradient-to-br from-[#54CF68] to-[#00827A] flex justify-between items-center rounded-lg'>
+                    <img src={vector1} alt="" />
+                    <div>
+                        <h1 className='text-4xl font-bold text-white mb-5'>Resolved</h1>
+                        <h1 className='text-4xl font-bold text-white text-center'>0</h1>
+                    </div>
+                    <img className='rotate-180' src={vector1} alt="" />
+                </div>
+            </div>
+        </Container>
+    );
+};
+
+export default CountCard;
