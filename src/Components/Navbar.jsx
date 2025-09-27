@@ -6,7 +6,7 @@ const Navbar = () => {
         <div className='shadow-sm'>
             <Container>
                 <nav className="px-8 py-4 flex justify-between items-center">
-                    <a href='body' className="md:text-xl text-sm font-bold cursor-pointer">PH University</a>
+                    <a href='body' className="md:text-xl text-sm font-bold cursor-pointer">CS — Ticket System</a>
                     <div className="md:flex hidden items-center gap-6 font-semibold">
                         <a href="#home" className="text-gray-500">
                             Home
